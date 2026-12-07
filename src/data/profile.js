@@ -327,7 +327,7 @@ export const profileData = {
       },
       {
         category: 'Ngoại ngữ',
-        items: ['Tiếng Việt (Bản ngữ)', 'Tiếng Anh (B2 — Đọc hiểu tốt tài liệu kỹ thuật)'],
+        items: ['Tiếng Việt (Bản ngữ)', 'Tiếng Anh (B2 — Đọc hiểu tài liệu kỹ thuật)'],
       },
     ],
     experience: [
