@@ -15,7 +15,13 @@ import { profileData } from './data/profile'
 const CURRENT_YEAR = new Date().getFullYear()
 
 function App() {
-  const [lang, setLang] = useState('en')
+  const [lang, setLang] = useState(() => {
+    if (typeof window !== 'undefined') {
+      const saved = window.localStorage.getItem('portfolio-lang')
+      if (saved === 'en' || saved === 'vi') return saved
+    }
+    return 'en'
+  })
   const [theme, setTheme] = useState(() => {
     if (typeof window !== 'undefined') {
       const saved = window.localStorage.getItem('portfolio-theme')
@@ -33,6 +39,7 @@ function App() {
 
   useEffect(() => {
     document.documentElement.lang = lang
+    window.localStorage.setItem('portfolio-lang', lang)
   }, [lang])
 
   const t = profileData[lang]
@@ -61,14 +68,22 @@ function App() {
           </nav>
 
           <div className="header-controls">
-            <button
-              type="button"
-              className="icon-btn"
-              onClick={() => setLang(lang === 'en' ? 'vi' : 'en')}
-              title="Switch language / Đổi ngôn ngữ"
-            >
-              {lang === 'en' ? 'VI' : 'EN'}
-            </button>
+            <div className="lang-switch" role="group" aria-label="Language selector">
+              <button
+                type="button"
+                className={`lang-opt ${lang === 'en' ? 'active' : ''}`}
+                onClick={() => setLang('en')}
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                className={`lang-opt ${lang === 'vi' ? 'active' : ''}`}
+                onClick={() => setLang('vi')}
+              >
+                VI
+              </button>
+            </div>
             <button
               type="button"
               className="icon-btn"
