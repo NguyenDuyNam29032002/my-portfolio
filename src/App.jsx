@@ -296,8 +296,8 @@ function App() {
               <div className="contact-card-left">
                 <Globe size={16} />
                 <div>
-                  <div className="contact-label">Social / Facebook</div>
-                  <div className="contact-value">Nguyen Duy Nam</div>
+                  <div className="contact-label">Website / Portfolio</div>
+                  <div className="contact-value">nguyenduynam29032002.github.io</div>
                 </div>
               </div>
               <ArrowUpRight size={15} className="copy-btn" />
