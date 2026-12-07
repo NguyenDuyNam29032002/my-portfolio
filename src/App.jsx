@@ -1,11 +1,9 @@
 import { useEffect, useState } from 'react'
 import {
-  ArrowUpRight,
   Calendar,
   Check,
   Copy,
   FileText,
-  Globe,
   Mail,
   MapPin,
   Moon,
@@ -286,22 +284,6 @@ function App() {
                 {copiedKey === 'phone' ? <Check size={15} /> : <Copy size={15} />}
               </button>
             </div>
-
-            <a
-              href={t.hero.website}
-              target="_blank"
-              rel="noreferrer"
-              className="contact-card"
-            >
-              <div className="contact-card-left">
-                <Globe size={16} />
-                <div>
-                  <div className="contact-label">Website / Portfolio</div>
-                  <div className="contact-value">nguyenduynam29032002.github.io</div>
-                </div>
-              </div>
-              <ArrowUpRight size={15} className="copy-btn" />
-            </a>
           </div>
         </section>
       </main>
