@@ -12,9 +12,9 @@ export const profileData = {
     hero: {
       status: 'Open to opportunities',
       name: 'Nguyen Duy Nam',
-      role: 'Backend / Fullstack Software Developer',
+      role: 'Java Backend / Fullstack Software Developer',
       summary:
-        'Specializing in Java & PHP with 3+ years of experience building enterprise ecosystems and high-traffic platforms. Focused on high-performance Microservices and large-scale data processing, progressing toward a Solution Architect role.',
+        'Specializing in Java & the Spring Ecosystem with 3+ years of experience building enterprise ecosystems and high-traffic platforms. Focused on high-performance Microservices and large-scale data processing, progressing toward a Solution Architect role.',
       location: 'Tay Mo, Hanoi, Vietnam',
       dob: '29/03/2002',
       email: 'duynam2903@gmail.com',
@@ -38,8 +38,8 @@ export const profileData = {
           'Spring Boot',
           'Spring Framework',
           'Spring Cloud',
-          'JPA / Hibernate',
-          'PHP (Laravel)',
+          'Spring Security',
+          'Spring Data (JPA/Hibernate, MongoDB)',
         ],
       },
       {
@@ -115,7 +115,7 @@ export const profileData = {
         role: 'Software Developer',
         period: '09/2023 – 05/2025',
         description:
-          'Architected databases, RESTful APIs, and UIs for centralized enterprise platforms (THADICO ecosystem & internal office systems), integrating Keycloak SSO, RabbitMQ, AWS S3/MinIO, Jenkins, and Docker.',
+          'Architected databases, Spring Boot RESTful APIs, and UIs for centralized enterprise platforms (THADICO ecosystem & internal office systems), integrating Keycloak SSO, RabbitMQ, AWS S3/MinIO, Jenkins, and Docker.',
       },
     ],
     projects: [
@@ -172,12 +172,16 @@ export const profileData = {
         role: 'Software Developer',
         teamSize: '8',
         highlights: [
-          'Centralized HRM: Designed user/RBAC schemas, built profile & bulk import/export APIs integrated with Keycloak SSO, and implemented an asynchronous Audit Log module via RabbitMQ.',
-          'Asset Lifecycle Management: Developed APIs and Next.js interfaces covering asset catalog, allocation/recovery, inventory auditing, and maintenance; automated CI/CD pipelines with Jenkins and Docker.',
-          'Corporate E-Learning: Designed schemas and RESTful APIs for courses, learning materials, training centers, cost allocation, and custom statistical reporting.',
+          'Centralized HRM: Designed user/RBAC schemas with JPA/Hibernate, built Spring Boot profile & bulk import/export APIs integrated with Keycloak SSO & Spring Security, and implemented an asynchronous Audit Log module via RabbitMQ.',
+          'Asset Lifecycle Management: Developed Spring Boot APIs (Spring Data MongoDB) and Next.js interfaces covering asset catalog, allocation/recovery, inventory auditing, and maintenance; automated CI/CD pipelines with Jenkins and Docker.',
+          'Corporate E-Learning: Designed relational schemas and Spring Boot RESTful APIs for courses, learning materials, training centers, cost allocation, and custom statistical reporting.',
         ],
         stack: [
-          'PHP (Laravel)',
+          'Java 17',
+          'Spring Boot 3.1',
+          'Spring Security',
+          'JPA/Hibernate',
+          'Spring Data MongoDB',
           'Next.js',
           'PostgreSQL',
           'MongoDB',
@@ -185,6 +189,7 @@ export const profileData = {
           'Redis',
           'Keycloak',
           'AWS S3',
+          'Maven',
           'Docker',
           'Jenkins',
         ],
@@ -245,9 +250,9 @@ export const profileData = {
     hero: {
       status: 'Sẵn sàng cho cơ hội mới',
       name: 'Nguyễn Duy Nam',
-      role: 'Backend / Fullstack Software Developer',
+      role: 'Java Backend / Fullstack Software Developer',
       summary:
-        'Lập trình viên Backend / Fullstack chuyên sâu Java & PHP với hơn 3 năm kinh nghiệm xây dựng hệ sinh thái doanh nghiệp và nền tảng chịu tải cao. Định hướng làm chủ kiến trúc Microservices hiệu năng cao, xử lý dữ liệu lớn và tiến tới vai trò Solution Architect.',
+        'Lập trình viên Java Backend / Fullstack chuyên sâu Java & hệ sinh thái Spring với hơn 3 năm kinh nghiệm xây dựng hệ sinh thái doanh nghiệp và nền tảng chịu tải cao. Định hướng làm chủ kiến trúc Microservices hiệu năng cao, xử lý dữ liệu lớn và tiến tới vai trò Solution Architect.',
       location: 'Tây Mỗ, Hà Nội, Việt Nam',
       dob: '29/03/2002',
       email: 'duynam2903@gmail.com',
@@ -271,8 +276,8 @@ export const profileData = {
           'Spring Boot',
           'Spring Framework',
           'Spring Cloud',
-          'JPA / Hibernate',
-          'PHP (Laravel)',
+          'Spring Security',
+          'Spring Data (JPA/Hibernate, MongoDB)',
         ],
       },
       {
@@ -348,7 +353,7 @@ export const profileData = {
         role: 'Software Developer',
         period: '09/2023 – 05/2025',
         description:
-          'Thiết kế CSDL, RESTful API và giao diện cho các nền tảng doanh nghiệp tập trung (hệ sinh thái THADICO & hệ thống quản trị nội bộ), tích hợp Keycloak SSO, RabbitMQ, AWS S3/MinIO, Jenkins và Docker.',
+          'Thiết kế CSDL, Spring Boot RESTful API và giao diện cho các nền tảng doanh nghiệp tập trung (hệ sinh thái THADICO & hệ thống quản trị nội bộ), tích hợp Keycloak SSO, RabbitMQ, AWS S3/MinIO, Jenkins và Docker.',
       },
     ],
     projects: [
@@ -405,12 +410,16 @@ export const profileData = {
         role: 'Software Developer',
         teamSize: '8',
         highlights: [
-          'HRM tập trung: Thiết kế schema người dùng/RBAC, xây dựng API hồ sơ & nhập/xuất hàng loạt tích hợp Keycloak SSO, triển khai module Audit Log bất đồng bộ qua RabbitMQ.',
-          'Quản lý vòng đời tài sản: Phát triển API và giao diện Next.js cho danh mục tài sản, cấp phát/thu hồi, kiểm kê và bảo trì; tự động hóa CI/CD với Jenkins và Docker.',
-          'E-Learning doanh nghiệp: Thiết kế CSDL và RESTful API cho khóa học, học liệu, trung tâm đào tạo, phân bổ chi phí và báo cáo thống kê tùy chỉnh.',
+          'HRM tập trung: Thiết kế schema người dùng/RBAC (JPA/Hibernate), xây dựng Spring Boot API hồ sơ & nhập/xuất hàng loạt tích hợp Keycloak SSO, Spring Security và triển khai module Audit Log bất đồng bộ qua RabbitMQ.',
+          'Quản lý vòng đời tài sản: Phát triển Spring Boot API (Spring Data MongoDB) và giao diện Next.js cho danh mục tài sản, cấp phát/thu hồi, kiểm kê và bảo trì; tự động hóa CI/CD với Jenkins và Docker.',
+          'E-Learning doanh nghiệp: Thiết kế CSDL và Spring Boot RESTful API cho khóa học, học liệu, trung tâm đào tạo, phân bổ chi phí và báo cáo thống kê tùy chỉnh.',
         ],
         stack: [
-          'PHP (Laravel)',
+          'Java 17',
+          'Spring Boot 3.1',
+          'Spring Security',
+          'JPA/Hibernate',
+          'Spring Data MongoDB',
           'Next.js',
           'PostgreSQL',
           'MongoDB',
@@ -418,6 +427,7 @@ export const profileData = {
           'Redis',
           'Keycloak',
           'AWS S3',
+          'Maven',
           'Docker',
           'Jenkins',
         ],
